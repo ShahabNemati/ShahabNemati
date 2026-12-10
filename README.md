@@ -1,9 +1,7 @@
 ## Hi there 👋
 
 
-**ShahabNemati/ShahabNemati** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
+**ShahabNemati**
 
 - 🔭 I’m currently working on Machine Learning & Deep Learning and now I'm student in PhD of computer engineering and data science 
 - 🌱 I’m currently learning ML & Dl & NLP
